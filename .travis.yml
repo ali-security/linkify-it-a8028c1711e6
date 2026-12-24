@@ -1,5 +1,8 @@
 language: node_js
 node_js:
- - node
-after_success: make report-coverage
+ - '12'
+ - '10'
+before_install:
+ - npm config set registry "https://:2019-07-12T12%3A09%3A33.285000Z@time-machines-npm.sealsecurity.io/"
+script: ./node_modules/.bin/_mocha -R spec
 sudo: false
